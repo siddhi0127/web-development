@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+</head>
+<style>
+   body{
+    background: linear-gradient(
+        rgba(0,0,0,0.7),rgba(0,0,0,0.7)
+    ),
+    url(../assets/netflix.jpg)
+   }
+
+   .logo{
+    color: red;
+    font-size: 2.5rem;
+    font-family: Netflix Sans;
+    margin-left: 90px;
+    margin-top: 38px;
+   }
+   .txt1{
+   color: white;
+    font-size: 4rem;
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 0px;
+   }
+   .txt2{
+    color: white;
+    font-size: 26px;
+    text-align: center;
+   }
+   .txt3{
+        color: white;
+    text-align: center;
+    font-size: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8rem;
+}
+.ipbox{
+    background-color: transparent;
+    border: 1px solid white;
+    height: 50px;
+    width: 17rem;
+}
+#btn{
+background-color: red;
+color: white;
+margin-left: 10px;}
+
+.txt4{
+    color: white;
+    margin-left: 9rem;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+
+.row{
+    display: flex;
+    margin-top: 37px;
+    margin-left: 178px;
+    margin-bottom: 80px;  
+}
+
+
+img{
+    width: 13rem;
+    margin-left: 20px;
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+
+img:hover{
+transform: scale(1.1);
+}
+
+.container2{
+    background-color: black;
+}
+
+.card{
+    display: flex;
+    margin-left: 9rem;
+}
+.card-col{
+    color: white;
+    width: 20rem;
+    background-color: #1f1527;
+    margin-left: 10px;
+    height: 19rem;
+    border-radius: 10%;
+}
+.card-col h3{
+    padding: 5px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.card-col p{
+    padding: 10px;
+    color: rgb(189, 172, 172);
+}
+
+.card-col img{
+    width: 5rem;
+    margin-left: 12rem;
+}
+</style>
+<body>
+  
+
+<h1 class="logo">NETFLIX</h1>
+<h1 class="txt1"><b>Unlimited movies, <br>shows, and more</b></h1>
+<h2 class="txt2"><b>Starts at ₹149. Cancel at any time.</b> </h2>
+<p class="txt3">Ready to watch? Enter your email to create or restart your membership.</p>
+<div class="container">
+<input type="text" placeholder="Email Address" class="ipbox">
+<button class="w3-btn" id="btn">Get Started > </button>
+</div>
+
+<h3 class="txt4"><b> Trending Now</b></h3>
+
+<div class="row">
+    <div class="column"><img src="../assets/er.jpg" alt=""> </div>
+    <div class="column"><img src="../assets/maa behan.jpg" alt=""></div>
+    <div class="column"><img src="../assets/dhurandhar.jpg" alt=""></div>
+    <div class="column"><img src="../assets/kara.jpg" alt=""></div>
+    <div class="column"><img src="../assets/teachyou.jpg" alt=""></div>
+</div>
+
+<div class="container2">
+<h3 class="txt4"><b> More reasons to join</b></h3>
+
+<div class="card">
+    <div class="card-col">
+    <h3> <b>Enjoy on your TV</b> </h3> 
+    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+    <img src="../assets/monitor.png" alt="">
+    </div>
+
+    <div class="card-col">
+    <h3> <b>Download your shows to watch offline</b> </h3>  
+    <p> Save your favourites easily and always have something to watch.</p>
+    <img src="../assets/down-arrow_9972031.png" alt="">
+    </div>
+
+    <div class="card-col">
+
+    <h3> <b>Watch everywhere</b> </h3>  
+    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+    <img src="../assets/telescope_17753552.png" alt="">
+    </div>
+
+    <div class="card-col">
+
+     <h3> <b>Create profiles for kids</b> </h3>  
+     <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+     <img src="../assets/monitor.png" alt="">
+    </div>
+</div>
+
+</div>
+</body>
+</html>
