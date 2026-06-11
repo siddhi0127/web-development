@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="form">
+
+        <p>Enter Name : </p>
+        <input type="text" id="name">
+        <p>Enter Email</p>
+        <input type="email" name="email" id="email">
+        <p>Enter Password</p>
+        <input type="password" name="password" id="password">
+
+        <button type="submit">Submit </button>
+
+    </form>
+
+    <script>
+
+        document.getElementById("form").addEventListener("submit",(e)=>{
+            e.preventDefault();
+            //name 
+            let name=document.getElementById("name").value
+            if(name === ""){
+                alert("Name Required");
+            }
+            else{
+                alert("Form submitted");
+            }
+
+            //email
+            let email=document.getElementById("email").value.trim();
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;        
+            if(emailPattern.test(email)){
+                alert("Valid");
+            }
+        
+        });
+
+    </script>
+</body>
+</html>
